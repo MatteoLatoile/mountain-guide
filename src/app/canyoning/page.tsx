@@ -1,0 +1,1 @@
+import {Detail} from "../ui"; export const metadata={title:"Canyoning dans le Sud",description:"Vasques, rappels et découverte des gorges selon les conditions."}; export default function Page(){return <Detail slug="canyoning"/>}

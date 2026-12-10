@@ -1,0 +1,1 @@
+import Link from "next/link";import {Intro} from "../ui";export const metadata={title:"Mentions légales"};export default function Page(){return <main><Intro title={"Mentions légales"} description={"Identité, coordonnées et hébergeur à compléter."}/><section className="section"><p><Link href="/activites">Découvrir les activités ↗</Link></p></section></main>}

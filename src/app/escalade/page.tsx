@@ -1,0 +1,1 @@
+import {Detail} from "../ui"; export const metadata={title:"Escalade dans le Sud de la France",description:"Découvrir la falaise, apprendre les gestes et progresser à son rythme."}; export default function Page(){return <Detail slug="escalade"/>}

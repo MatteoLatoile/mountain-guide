@@ -1,0 +1,1 @@
+import {Detail} from "../../ui"; export const metadata={title:"Stages escalade enfants",description:"Apprendre en jouant, développer la confiance et découvrir la nature."}; export default function Page(){return <Detail slug="escalade/enfants"/>}

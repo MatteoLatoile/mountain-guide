@@ -1,0 +1,1 @@
+import {Detail} from "../../ui"; export const metadata={title:"Stages escalade adolescents",description:"Progresser en autonomie et partager des défis adaptés."}; export default function Page(){return <Detail slug="escalade/adolescents"/>}

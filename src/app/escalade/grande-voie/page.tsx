@@ -1,0 +1,1 @@
+import {Detail} from "../../ui"; export const metadata={title:"Escalade grande voie",description:"Découvrir les itinéraires de plusieurs longueurs et les techniques de progression."}; export default function Page(){return <Detail slug="escalade/grande-voie"/>}

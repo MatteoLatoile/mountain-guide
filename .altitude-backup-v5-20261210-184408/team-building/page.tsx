@@ -1,0 +1,1 @@
+import {Detail} from "../ui"; export const metadata={title:"Team building sportif",description:"Renforcer la cohésion par des défis accessibles et collectifs."}; export default function Page(){return <Detail slug="team-building"/>}

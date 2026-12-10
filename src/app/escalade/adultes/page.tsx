@@ -1,0 +1,1 @@
+import {Detail} from "../../ui"; export const metadata={title:"Escalade adultes",description:"Initiation ou perfectionnement technique en falaise."}; export default function Page(){return <Detail slug="escalade/adultes"/>}

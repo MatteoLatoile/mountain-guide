@@ -1,0 +1,1 @@
+import {Suspense} from 'react';import Booking from './booking';export default function Page(){return <Suspense fallback={<p>Chargement…</p>}><Booking/></Suspense>}

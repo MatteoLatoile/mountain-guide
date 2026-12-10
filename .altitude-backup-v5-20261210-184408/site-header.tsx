@@ -1,0 +1,4 @@
+"use client";
+import Link from 'next/link';import {useState} from 'react';import {usePathname} from 'next/navigation';
+const links=[['/activites','Activités'],['/calendrier','Calendrier'],['/evg-evjf','EVG'],['/team-building','Entreprises'],['/a-propos','Le guide']];
+export default function SiteHeader(){const [open,setOpen]=useState(false);const path=usePathname();return <header className="site-header"><Link className="brand" href="/" onClick={()=>setOpen(false)}>△ ALTITUDE<span>GUIDE DE HAUTE MONTAGNE</span></Link><button className="menu-toggle" aria-expanded={open} aria-controls="site-nav" onClick={()=>setOpen(!open)}>{open?'Fermer':'Menu'}</button><nav id="site-nav" className={open?'is-open':''}>{links.map(([href,label])=><Link key={href} href={href} aria-current={path===href?'page':undefined} onClick={()=>setOpen(false)}>{label}</Link>)}</nav><Link className="button header-book" href="/reservation" onClick={()=>setOpen(false)}>Réserver ↗</Link></header>}
