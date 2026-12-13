@@ -1,1 +1,1 @@
-import {Detail} from "../ui"; export const metadata={title:"Via ferrata",description:"Prendre de la hauteur sur un parcours équipé."}; export default function Page(){return <Detail slug="via-ferrata"/>}
+import Catalogue from "../catalogue";export default function Page(){return <Catalogue category="via-ferrata"/>}

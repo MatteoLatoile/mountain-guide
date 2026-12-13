@@ -1,1 +1,1 @@
-import {Detail} from "../ui"; export const metadata={title:"Journées entreprises et CSE",description:"Des expériences de pleine nature adaptées à vos équipes."}; export default function Page(){return <Detail slug="entreprises-cse"/>}
+import Catalogue from "../catalogue";export default function Page(){return <Catalogue category="entreprises-cse"/>}

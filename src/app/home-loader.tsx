@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { useEffect, useState } from "react";
 
@@ -62,7 +62,7 @@ export default function HomeLoader() {
           fill="none" stroke="currentColor" strokeWidth="2">
           <path d="M8 57L39 9L70 57Z M51 28L65 9L96 57H70"/>
         </svg>
-        <strong>ALTITUDE</strong>
+        <strong>ROC ALTITUDE</strong>
         <small>GUIDE DE HAUTE MONTAGNE</small>
         <div className="loader-track">
           <div className="loader-progress"/>

@@ -1,1 +1,1 @@
-import {Cards,Intro} from "../ui"; export const metadata={title:"Activités sportives dans le Sud"};export default function Page(){return <main><Intro title="Choisissez votre aventure" description="Escalade, canyoning, via ferrata et stages."/><section className="section"><Cards/><h2>Groupes et entreprises</h2><Cards group/></section></main>}
+import Catalogue from "../catalogue";export const metadata={title:"Toutes les activités"};export default function Page(){return <Catalogue/>}

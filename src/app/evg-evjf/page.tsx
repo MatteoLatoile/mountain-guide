@@ -1,1 +1,1 @@
-import {Detail} from "../ui"; export const metadata={title:"EVG / EVJF sportif",description:"Une aventure collective pour célébrer un moment unique."}; export default function Page(){return <Detail slug="evg-evjf"/>}
+import Catalogue from "../catalogue";export default function Page(){return <Catalogue category="evg-evjf"/>}
