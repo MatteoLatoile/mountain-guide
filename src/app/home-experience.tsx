@@ -73,7 +73,7 @@ export default function HomeExperience() {
         await Promise.race([
           Promise.allSettled([
             document.fonts.ready,
-            preloadBackground(background),
+            preloadBackground(background ?? null),
           ]),
           sleep(6200),
         ]);
